@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gospelize</title>
+  <link rel="icon" href="../imagens/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="../css/pagina_cadastro.css" />
+  <!--Link para documento CSS-->
+</head>
+
+<body>
+  <!--Logo abaixo está o Cabeçalho com o nome e foto do site centrais da Pagina inical-->
+
+  <header>
+    <div class="cabecalho">
+      <a href="../index.html"><img src="../imagens/logo sem fundo.png" height="70" /></a>
+
+      <span>GOSPELIZE</span>
+    </div>
+
+    <!--Logo abaixo temos a Nav que está como comentário para que não apareça na tela, caso queira testar layout basta retira-la do comentário-->
+
+    <nav>
+      <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="notícias.html">Notícias</a></li>
+        <li><a href="artigos.html">Artigos</a></li>
+        <li><a href="documentarios.html">Documentários</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section>
+    <form id="form-cadastro" name="Cadastro dos documentários" method="post" action="login.html" autocomplete="on">
+      <h1>
+        Cadastre-se para conteudos <br />
+        exclusivos da Gospelize
+      </h1>
+      <!--Fieldset(1)-->
+      <fieldset>
+        <div class="container">
+          <!--NOME-->
+          <input type="text" id="nome" name="Nome" placeholder=" " required />
+          <label>Nome:</label>
+        </div>
+        <div class="container">
+          <!--LOGIN-->
+          <input type="text" id="login" name="login" placeholder=" " required />
+          <label>Login:</label>
+        </div>
+      </fieldset>
+      <!--Fieldset(2)-->
+      <fieldset>
+        <div class="container">
+          <!--SENHA-->
+          <input type="password" id="senha" name="Senha" placeholder=" " required />
+          <label>Senha:</label>
+        </div>
+        <div class="container">
+          <!--CONFIRMAR SENHA-->
+          <input type="password" id="confsenha" name="confsenha" placeholder=" " required />
+          <label>Confirmar Senha:</label>
+        </div>
+      </fieldset>
+      <!--Fieldset(3)-->
+      <fieldset>
+        <div class="container">
+          <!--EMAIL-->
+          <input type="email" id="email" name="E-mail" placeholder=" " required />
+          <label>E-mail:</label>
+        </div>
+        <div class="container">
+          <!--CELULAR-->
+          <input type="tel" name="Celular" placeholder=" " required />
+          <label>Celular:</label>
+        </div>
+      </fieldset>
+      <!--Fieldset(4)-->
+      <fieldset>
+        <div class="container">
+          <!--CPF-->
+          <input type="text" id="cpf" name="cpf" pattern="\d{11}" placeholder=" " />
+          <label>CPF:</label>
+        </div>
+        <div class="container">
+          <!--CEP-->
+          <input type="text" id="cep" name="cep" placeholder=" " required />
+          <label>CEP:</label>
+        </div>
+      </fieldset>
+      <!--Fieldset(5)-->
+      <fieldset>
+        <div class="container">
+          <!--ENDEREÇO-->
+          <input type="text" name="endereço" id="endereco" placeholder=" " required />
+          <label>Endereço:</label>
+        </div>
+        <div class="container">
+          <!--BAIRRO-->
+          <input type="text" name="bairro" id="bairro" placeholder=" " required />
+          <label>Bairro:</label>
+        </div>
+      </fieldset>
+      <!--Fieldset(6)-->
+      <fieldset>
+        <div id="check">
+          <!--CHECK-->
+          <input type="checkbox" name="accept" placeholder=" " required />
+          <label>Aceitar os termos</label>
+        </div>
+        <a href="#">Ler termos de uso</a>
+        <label><a href="../paginas/login.html">Já tem uma conta? Entre!</a></label>
+      </fieldset>
+      <!--Fieldset(7)-->
+      <fieldset>
+        <div class="botoes">
+          <!--Botão de limpar Formulário-->
+          <input type="reset" value="Limpar Formulário" />
+          <!--Botão de Enviar Formulário-->
+          <input type="submit" value="Criar conta" />
+        </div>
+      </fieldset>
+    </form>
+    <script src="../java/script_cadastro.js"></script>
+    <script src="https://viacep.com.br/js/cep.js"></script>
+  </section>
+</body>
+
+</html>

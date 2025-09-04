@@ -1,0 +1,337 @@
+/* mudança do body */
+body.dark-mode {
+  background-color: #000000;
+  color: #f1f1f1;
+}
+
+/* mudança do pesquisar */
+body.dark-mode input[type="text"] {
+  background-color: #000000;
+  color: #fff;
+}
+
+/* mudança do botao dark mode */
+body.dark-mode #toggle-dark {
+  background-color: #2f3640;
+  color: #f5f6fa;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+
+/* botao dark mode */
+#toggle-dark {
+  background-color: #ffffff;
+  color: #4682b4;
+  border: none;
+  border-radius: 25px;
+  padding: 5px 10px;
+  font-weight: bold;
+  display: flex;
+  margin: 3%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* cabeçalho, a parte onde tem a logo e o nome */
+.cabecalho {
+  background-color: #4682b4;
+  color: white;
+  padding: 33px;
+  align-items: center;
+  font-size: 1.8em;
+  font-weight: bold;
+  display: flex;
+}
+
+.cabecalho img {
+  float: left;
+  /* posiciona a imagem à esquerda */
+}
+
+.cabecalho span {
+  margin: auto;
+  /* posiciona a imagem à esquerda */
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: larger;
+}
+
+/* barra de navegaçao, onde fica o pesquisar e os links */
+nav {
+  background-color: #79a9b9;
+  color: #ffffff;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  padding: 8px;
+  text-align: center;
+  font-size: 1.8em;
+}
+
+/* espaçamento */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  padding: 0%;
+  margin: 0%;
+  align-items: center;
+}
+
+/* links */
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+
+}
+
+/* pesquisar */
+nav button {
+  /*BOTAO DE CADASTRO*/
+  border-radius: 15px;
+  padding: 10px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: bold;
+  font-size: 15px;
+  color: #386c96;
+  background-color: #b7e1f0;
+  margin-right: 20px;
+  border: none;
+}
+
+nav button:hover {
+  /*BOTAO DE CADASTRO*/
+  color: #a2cdf0;
+  background-color: #4682b4;
+}
+
+.botoes {
+  text-align: center;
+  justify-content: space-around;
+  display: flex;
+  margin: 5px;
+}
+
+/* carrossel de imagens */
+.slider {
+  position: relative;
+  width: 400%;
+  max-width: 1000px;
+  text-align: center;
+  margin: 50px auto;
+  overflow: hidden;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease;
+  width: 100%;
+}
+
+.slide {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.slide img {
+  width: 100%;
+  height: auto;
+}
+
+/* posiçao dos botoes */
+.controls {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+}
+
+/* botoes "prev" e "next" */
+.botao button {
+  background-color: #d0eaff;
+  color: #4682b4;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 15px;
+  z-index: 1000;
+  transition: background-color 0.3s;
+}
+
+/* mudança quando passa o mouse no botao */
+.botao button:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.prev {
+  position: absolute;
+  left: 0%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.next {
+  position: absolute;
+  right: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/*Tabelas de noticias da pagina*/
+table {
+  margin: auto;
+  padding: 2%;
+}
+
+#NotTitulo {
+  /*TITULO = "Noticias recentes"*/
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #4682b4;
+  margin: 2%;
+}
+
+.conteudo1 {
+  /*Noticias superiores*/
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ff2121;
+  font-weight: bold;
+  font-size: 125%;
+}
+
+.conteudo2 {
+  /*Noticias superiores*/
+  font-family: Arial, Helvetica, sans-serif;
+  color: #4682b4;
+  font-weight: bold;
+  font-size: 125%;
+}
+
+.conteudo3 {
+  /*Noticias superiores*/
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1c9c1c;
+  font-weight: bold;
+  font-size: 125%;
+}
+
+.contentnot1 {
+  /*Texto de descrição das noticias superiores*/
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-style: italic;
+  font-size: 120%;
+}
+
+.noticias2 table td {
+  /*Noticias inferiores*/
+  text-align: center;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-style: italic;
+  font-size: 120%;
+  padding: 7px;
+}
+
+.gallery a {
+  flex: 1 1 calc(20% - 10px);
+  max-width: calc(20% - 10px);
+}
+
+img:hover {
+  transition: transform 0.3s;
+  transform: scale(0.5);
+  transform: scale(1.05);
+}
+
+.text1 {
+  color: aliceblue;
+  text-align: start;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+}
+
+.text2 {
+  color: aliceblue;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+}
+
+/*Rodapé de informações*/
+footer {
+  background-color: #4682b4;
+  color: #ffffff;
+  text-align: center;
+}
+
+.rodape {
+  background-color: #386c96;
+  padding: 33px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  justify-content: space-around;
+  font-size: 1.8em;
+  font-weight: bold;
+  display: flex;
+}
+#btn-cadastre-se {
+  display: flex;
+  flex-direction: row; /* muda de column para row */
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.rodape img {
+  /*GOSPELIZE LOGO*/
+  float: left;
+  /* posiciona a imagem à esquerda */
+}
+
+.rodape h1 {
+  /*TEXTO*/
+  margin: auto;
+  /* posiciona a imagem à esquerda */
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: larger;
+  color: #ffffff;
+}
+
+.rodape button {
+  /*BOTAO DE CADASTRO*/
+  border-radius: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  padding: 25px;
+  color: #386c96;
+  background-color: #b7e1f0;
+  border: none;
+}
+
+.rodape button:hover {
+  /*BOTAO DE CADASTRO*/
+  color: #a2cdf0;
+  background-color: #28414b;
+}
+
+.rodape_links {
+  /*LINKS*/
+  padding: 10px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #4682b4;
+  text-align: center;
+  font-weight: bold;
+}
+
+.rodape_links a {
+  color: white;
+  text-decoration: none;
+}
+
+.rodape_links a:hover {
+  color: #b7e1f0;
+}
+
+.direitos {
+  padding: 20px;
+  margin: 20px;
+  background-color: #4682b4;
+  text-align: center;
+  font-weight: bold;
+}

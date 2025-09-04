@@ -1,0 +1,44 @@
+.cabecalho {
+  background-color: #4682b4;
+  color: white;
+  padding: 33px;
+  align-items: center;
+  font-size: 1.8em;
+  font-weight: bold;
+  display: flex;
+}
+
+.cabecalho img {
+  float: left;
+  /* posiciona a imagem à esquerda */
+}
+
+.cabecalho span {
+  margin: auto;
+  /* posiciona a imagem à esquerda */
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: larger;
+}
+
+nav {
+  background-color: #add8e6;
+  color: #4682b4;
+  font-family: "Courier New", Courier, monospace;
+  padding: 10px;
+  text-align: center;
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  padding: 0%;
+  margin: 0%;
+}
+
+nav a {
+  color: #4682b4;
+  text-decoration: none;
+}

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gospelize</title>
+  <link rel="icon" href="imagens/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/pagina_inicial.css"> <!--Link para documento CSS-->
+</head>
+
+<body>
+  <!--Logo abaixo está o Cabeçalho com o nome e foto do site centrais da Pagina inical-->
+
+  <header>
+    <div class="cabecalho">
+      <img src="imagens/logo sem fundo.png" height=70>
+
+      <span>GOSPELIZE</span>
+
+    </div>
+
+    <!--Logo abaixo está Barra de navegação com os links para as outras páginas do site centrais da Pagina inical-->
+
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="paginas/notícias.html">Notícias</a></li>
+        <li><a href="paginas/artigos.html">Artigos</a></li>
+        <li><a href="../paginas/documentarios.html" id="link-docs">Documentários</a></li>
+
+        <div class="botoes">
+
+          <li><a href="paginas/cadastro.html" id="btn-cadastrar"><button>CADASTRE-SE</button></a></li>
+          <li><a href="paginas/login.html" id="btn-entrar"><button>ENTRAR</button></a></li>
+          <li id="li-sair">
+            <button id="btn-sair">SAIR DA CONTA</button>
+          </li>
+
+        </div>
+      </ul>
+    </nav>
+  </header>
+
+  <!--botao para o dark mode-->
+
+  <button id="toggle-dark">Alternar modo</button>
+
+
+  <!--Logo abaixo está o Carrocel com as fotos dos documentários, se a pessoa clicar em qualquer uma será enviada para página de formulário para se cadastrar-->
+
+  <section>
+    <div class="slider">
+      <div class="slides">
+        <div class="slide">
+          <a href="paginas/cadastro.html"><img src="imagens/doc_ billy graham.png""></a>
+        </div>
+        <div class=" slide">
+            <a href="paginas/cadastro.html"><img src="imagens/doc_cs lewis.png"></a>
+        </div>
+        <div class="slide">
+          <a href="paginas/cadastro.html"><img src="imagens/doc_reforma protestante.png"></a>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="botao">
+          <button id="prev" class="prev">&#10094;</button>
+          <button id="next" class="next">&#10095;</button>
+        </div>
+      </div>
+      <script src="java/script.js"></script> <!--Link para o documento JS do Carrocel-->
+    </div>
+  </section>
+
+  <section>
+    <!-- titulo da pagina -->
+    <div>
+      <h1 id="NotTitulo">NOTÍCIAS RECENTES</h1>
+    </div>
+
+    <!--Logo abaixo se inicia a Tabela das Noticias centrais da Pagina inical-->
+
+    <table>
+
+      <tr> <!--Notícia do André Valadão-->
+        <td>
+          <a href="paginas/areavip.html"><img src="imagens/areavip.jpg" alt="Área VIP" height="200"></a>
+        </td>
+        <td>
+          <div class="conteudo1">
+            POLÊMICA<br>
+            ________________________________<p>
+          </div>
+          <div class="contentnot1">
+            Após polêmica Pastor André Valadão explica <br> criação de área vip em sua igreja evangélica
+        </td>
+        </div>
+      </tr>
+
+      <tr> <!--Notícia da 5temp do The Chosen-->
+        <td>
+          <div class="conteudo2">
+            AUDIOVISUAL<br>
+            _______________________________<p>
+          </div>
+          <div class="contentnot1">
+            Quinta temporada de The chosen chega <br> nos cinemas já emocionando espectadores
+        </td>
+        <td><a href="paginas/thechosen.html"><img src="imagens/the-chosen.jpg" alt="thechosen5temporada"
+              height="200"></a></td>
+        </div>
+      </tr>
+
+      <tr> <!--Notícia do louvor Fogo Arderá-->
+        <td><a href="paginas/fogoardera.html"><img src="imagens/o fogo ardera.jpg" alt="o fogo ardera" height="200"></a>
+        </td>
+
+        <td>
+          <div class="conteudo3">
+            LOUVORES<br>
+            ________________________________<p>
+          </div>
+          <div class="contentnot1">
+            Jovem compõe louvor "fogo arderá" e alcança <br> mais de 10 milhões de visualizações
+        </td>
+        </div>
+      </tr>
+
+    </table>
+
+    <!--Logo abaixo se inicia a Tabela das Noticias inferiores da Pagina inical-->
+
+    <div class="noticias2">
+
+      <table>
+        <tr>
+          <td><a href="paginas/louvores.html"><img src="imagens/top10louvor.jpg" alt="louvores" height="150"></a></td>
+
+          <td><a href="paginas/feparaompossivel.html"><img src="imagens/feparaoimpossivel.jpg"
+                alt="Fé para o impossivel" height="150"></a></td>
+
+          <td><a href="paginas/jotape.html"><img src="imagens/jotape.jpg" alt="jotape" height="150"></a></td>
+
+          <td><a href="paginas/elizeuemiguel.html"><img src="imagens/eliseuemiguel.jpg" alt="o fogo ardera"
+                height="150"></a></td>
+        </tr>
+        <tr>
+          <td>Top 10 louvores mais escutados no <br>
+            deezer nesta semana</td>
+
+          <td>Filme Cristão nacional baseado em <br>
+            fatos reais "fé para o impossivel" já
+            <br> está nos cinemas
+          </td>
+
+          <td>Rapper Jottapê anuncia sua <br>
+            conversão cristianismo</td>
+
+          <td>Pastor Elizeu Rodrigues está
+            <br> mentorando Miguel Oliveira
+            <br> gerando polêmica
+          </td>
+
+        </tr>
+      </table>
+  </section>
+
+
+
+  <!--Logo abaixo se inicia o Rodapé do site com informações das Noticias inferiores da Pagina inical-->
+
+  <footer>
+    <div class="rodape">
+      <img src="imagens/logo sem fundo.png" height=70>
+
+      <div id="btn-cadastre-se">
+
+      <h1>Gospelize / Cadastre-se para ter conteúdos exclusivos</h1>
+
+      <a href="paginas/cadastro.html"><button>CADASTRE-SE</button></a>
+
+      </div>
+      
+    </div>
+
+    <p class="rodape_links">
+      <a href="paginas/notícias.html">Noticias</a> |
+      <a href="paginas/artigos.html">Artigos</a>|
+      <a href="paginas/documentarios.html">Documentarios</a>
+    </p>
+    <p class="rodape_links">Quem somos |Termos de uso Políticas de Privacidade | Redes sociais | Código de Conduta Ética
+    </p>
+    <p class="direitos">&copy; 2025 Gospelize. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="../GOSPELIZE/java/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,257 @@
+body {
+  background-color: rgb(255, 255, 255);
+}
+
+body.dark-mode {
+  background-color: #000000;
+}
+
+/* dark mode de todos citados
+obs: não houve mudança, era so eu nao colocar nada, mas deixei aqui para mostrar como muda as coisas no dark mode */
+body.dark-mode header,
+body.dark-mode footer,
+body.dark-mode .cabecalho,
+body.dark-mode .rodape {
+  background-color: #4682b4;
+  color: #f1f1f1;
+}
+
+/* dark mode link*/
+body.dark-mode a {
+  color: white;
+}
+
+/* dark mode descriçoes -> Audiovisual*/
+body.dark-mode.desc,
+body.dark-mode.desc2,
+body.dark-mode {
+  color: white;
+}
+
+/* mudança do botao dark mode */
+body.dark-mode #toggle-dark {
+  background-color: #2f3640;
+  color: #f5f6fa;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+
+/* botao dark mode */
+#toggle-dark {
+  background-color: #ffffff;
+  color: #4682b4;
+  border: none;
+  border-radius: 25px;
+  padding: 5px 10px;
+  font-weight: bold;
+  display: flex;
+  margin: 3%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* cabeçalho, a parte onde tem a logo e o nome */
+.cabecalho {
+  background-color: #4682b4;
+  color: white;
+  padding: 33px;
+  align-items: center;
+  font-size: 1.8em;
+  font-weight: bold;
+  display: flex;
+}
+
+.cabecalho img {
+  float: left;
+  /* posiciona a imagem à esquerda */
+}
+
+.cabecalho span {
+  margin: auto;
+  /* posiciona a imagem à esquerda */
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: larger;
+}
+
+/* barra de navegaçao, onde fica o pesquisar e os links */
+nav {
+  background-color: #79a9b9;
+  color: #ffffff;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  padding: 8px;
+  text-align: center;
+  font-size: 1.8em;
+}
+
+/* espaçamento */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  padding: 0%;
+  margin: 0%;
+  align-items: center;
+}
+
+/* links */
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+}
+nav button {
+  /*BOTAO DE CADASTRO*/
+  border-radius: 15px;
+  padding: 10px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: bold;
+  font-size: 15px;
+  color: #386c96;
+  background-color: #b7e1f0;
+  margin-right: 20px;
+  border: none;
+}
+
+nav button:hover {
+  /*BOTAO DE CADASTRO*/
+  color: #a2cdf0;
+  background-color: #4682b4;
+}
+
+.botoes {
+  text-align: center;
+  justify-content: space-around;
+  display: flex;
+  margin: 5px;
+}
+
+section {
+  margin-bottom: 200px;
+}
+
+h1 {
+  color: #4682b4;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 30px;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.desc {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 25px;
+  text-align: center;
+  margin: 3%;
+}
+
+.title {
+  color: #4682b4;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 3%;
+}
+
+.desc2 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 20px;
+  margin: 5%;
+}
+
+.desc3 {
+  color: #70a0c7;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 25px;
+  font-weight: bold;
+  margin-left: 8%;
+}
+
+.docus {
+  text-align: center;
+  padding: 15px;
+}
+.docus img {
+  padding: 10px;
+  height: 380px;
+}
+.docus img:hover {
+  transition: transform 0.3s;
+  transform: scale(0.5);
+  transform: scale(1.05);
+}
+
+/*Rodapé de informações*/
+footer {
+  background-color: #4682b4;
+  color: #ffffff;
+  text-align: center;
+}
+
+footer h1 {
+  color: #ffffff;
+}
+
+.rodape {
+  background-color: #386c96;
+  padding: 33px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  justify-content: space-around;
+  font-size: 1.8em;
+  font-weight: bold;
+  display: flex;
+}
+
+.rodape img {
+  /*GOSPELIZE LOGO*/
+  float: left;
+  height: 70px;
+  /* posiciona a imagem à esquerda */
+}
+
+.rodape h1 {
+  /*TEXTO*/
+  margin: auto;
+  /* posiciona a imagem à esquerda */
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: larger;
+}
+
+.rodape button {
+  /*BOTAO DE CADASTRO*/
+  border-radius: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  color: #386c96;
+  background-color: #b7e1f0;
+  border: none;
+}
+
+.rodape button:hover {
+  /*BOTAO DE CADASTRO*/
+  color: #a2cdf0;
+  background-color: #28414b;
+}
+
+.rodape_links {
+  /*LINKS*/
+  padding: 10px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #4682b4;
+  text-align: center;
+  font-weight: bold;
+}
+
+.rodape_links a {
+  color: white;
+  text-decoration: none;
+}
+
+.rodape_links a:hover {
+  color: #b7e1f0;
+}
+
+.direitos {
+  padding: 20px;
+  margin: 20px;
+  background-color: #4682b4;
+  text-align: center;
+  font-weight: bold;
+}

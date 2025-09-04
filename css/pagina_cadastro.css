@@ -1,0 +1,225 @@
+/* cabeçalho */
+.cabecalho {
+  background-color: #4682b4;
+  color: white;
+  padding: 38px;
+  align-items: center;
+  font-size: 1.8em;
+  font-weight: bold;
+  display: flex;
+}
+
+.cabecalho img {
+  float: left;
+  /* posiciona a imagem à esquerda */
+}
+
+.cabecalho span {
+  margin: auto;
+  /* posiciona a imagem à esquerda */
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: larger;
+}
+
+/* barra de navegaçao */
+nav {
+  background-color: #79a9b9;
+  color: #ffffff;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  padding: 10px;
+  text-align: center;
+  font-size: 1.8em;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  padding: 0%;
+  margin: 0%;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* background + formulario */
+section {
+  /*Imagem de fundo da página de cadastro*/
+  background-image: url(../imagens/docbackground.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  /*Propriedades*/
+  display: flex;
+  /*Deixa a pagina flexivel para alterações posteriores*/
+  align-items: center;
+  justify-content: center;
+  min-height: 170vh;
+  /*Viewport - onde que os itens da section estarão visualizados na Página*/
+}
+
+/* formulario */
+form {
+  background-color: #21415c;
+  padding: 30px;
+  max-width: 500w;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgb(0, 0, 0);
+}
+
+form h1 {
+  padding: 40px 10px;
+  text-align: center;
+  color: white;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+fieldset {
+  border: none;
+  text-align: center;
+  justify-content: space-between;
+}
+
+fieldset:nth-child(1) {
+  display: flex;
+}
+
+fieldset:nth-child(2) {
+  display: flex;
+}
+
+fieldset:nth-child(3) {
+  display: flex;
+}
+
+fieldset:nth-child(4) {
+  display: flex;
+}
+
+fieldset:nth-child(5) {
+  display: flex;
+}
+
+fieldset:nth-child(6) {
+  display: flex;
+}
+
+fieldset:nth-child(7) {
+  display: flex;
+  padding: 10px;
+}
+
+.container {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+/*Todas as labels do Formulário*/
+.container label {
+  position: absolute;
+  top: 18px;
+  left: 15px;
+  font-size: 16px;
+  color: #011729;
+  transition: 0.2s ease-out;
+  pointer-events: none;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.container input:focus ~ label,
+.container input:not(:placeholder-shown) ~ label {
+  top: 5px;
+  font-size: 14px;
+  color: #4682b4;
+}
+
+/*Todas os Inputs do Formulário*/
+.container input {
+  padding: 35px 25px 20px 25px;
+  border: none;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: rgb(189, 209, 211);
+  color: #011729;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+select {
+  width: 96%;
+  height: 40px;
+  margin-bottom: 20px;
+}
+
+#check {
+  display: flex;
+  align-items: center;
+}
+
+#check input {
+  display: flex;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  margin: auto 0;
+}
+
+#check label {
+  margin: auto 10px;
+  color: white;
+  transition: 0.5;
+}
+
+#check input:checked ~ label,
+#check input:valid ~ label {
+  color: deepskyblue;
+}
+
+form a {
+  text-decoration: none;
+  font-size: 16px;
+  color: #fff;
+  font-weight: 500;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  width: 30%;
+  height: 20%;
+  text-align: center;
+}
+form a:hover {
+  color:lightblue;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  width: 45%;
+  height: 40px;
+  background-color: cadetblue;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+input[type="submit"]:hover,
+input[type="reset"]:hover{
+  background-color:#182936;
+}
+
+.botoes {
+  padding: 20;
+  margin: 20px;
+}
